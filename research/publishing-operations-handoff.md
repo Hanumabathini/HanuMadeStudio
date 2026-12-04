@@ -178,6 +178,20 @@ Do not change approved titles or designs without owner approval.
 - KDP goal daily planner (separate product, 120pp, 8.5×11, black ink): print $3.04;
   at $12.99 royalty $4.75. Low-content — no free ISBN.
 
+### Bundles — FINAL mapping (approved, not proposed)
+
+- Parents' Legacy — 01 The Woman Before Mom + 02 The Man Before Dad, $16.99. Saving $2.99 vs $19.98 individual.
+- Grandparents' Legacy — 03 Her Lifetime of Memories + 04 A Life Worth Remembering, $16.99. Retained as 03+04; grandparent audience made clear through the bundle description, not a title change.
+- Generations & New Beginnings — 05 The Stories That Connect Us + 06 Your First Thousand Days, $16.99. Saving $2.99.
+- Heritage Collection — 01+02+03+04, $29.99. Saving $9.97 vs $39.96.
+- Complete Family Legacy Library — all 6, $39.99. Saving $19.95 vs $59.94. 912 pages, 384 prompts. FEATURED premium digital offer.
+- Bundles count SEPARATELY from the 100 original products.
+- Design: original book covers unchanged; gold bundle badge ONLY on separate promotional artwork.
+- Payhip = primary bundle platform (native bundles verified, 5 GB/file). Etsy packaging note (planning only, Etsy on hold): 5 files max, 20 MB/file; Complete Library does NOT fit as 6 PDFs — needs 3 ZIPs of 2, each ≤20 MB. Actual PDF sizes NOT yet measured.
+- Overlap warning required in every bundle listing: Heritage contains Parents' + Grandparents' in full; Complete contains all other bundles. Digital downloads non-refundable once downloaded.
+- Bundle net (verified formulas): $16.99 — Payhip keeps $15.35 (Etsy $14.93 planning); $29.99 — Payhip keeps $27.32 (Etsy $26.69); $39.99 — Payhip keeps $36.53 (Etsy $35.74). Bundles earn less per buyer than individual sales; they pay only if they lift conversion / order value.
+- Physical gift sets DEFERRED to Phase 2 (Lulu Direct, BookVault). Do NOT introduce Shopify / WooCommerce / Wix solely for physical bundles.
+
 ## Release gates
 
 - Owner confirms commercial activity authorization, legal/tax eligibility and account
@@ -246,3 +260,88 @@ not count format variants as distinct books. Existing plan prioritizes KDP/Payhi
 defers paid Etsy; newer discussion proposes digital-first launch. Resolve sequencing
 with owner before any fees or publication. Note: low-content titles cannot use KDP
 Series, which affects the 36-series objective for this collection.
+
+## Final consolidation — Dec 4, 2026 (owner-approved strategy)
+
+Owner decisions Dec 4, 2026, 12:35 CT — supersede earlier multi-channel plans.
+
+### Commercial strategy (approved)
+
+1. Payhip = PRIMARY digital marketplace for individual products AND bundles, subject to final eligibility verification. No Payhip listing until verified.
+2. Amazon KDP = PRIMARY print-on-demand provider. Paperback launch format; hardcover deferred.
+3. Etsy ON HOLD until guided journals are confirmed eligible under its updated AI-content policies. No Etsy shop or listing until then. Etsy figures below are planning only.
+4. hanumadestudio.com = official brand and product discovery website.
+5. ISBN budget $0. Publish without ISBN where eligible (low-content: no free KDP ISBN). Purchased ISBNs only if commercially justified + owner approves.
+6. Approved prices + 5 bundles retained: PB $14.99 / HC $24.99 deferred / PDF $9.99; bundles $16.99 / $16.99 / $16.99 / $29.99 / $39.99.
+7. KDP submission calendar respects 2 titles/format/week (see below).
+8. Draft licence, privacy policy, terms, refund policy + support process prepared — DRAFTS, not legal advice, owner approval required. Full drafts are in the Dec 4 consolidation pack.
+9. AI provenance register created — tool(s), version, human contributions and commercial rights are UNKNOWN until the owner records them. Nothing invented.
+10. Do NOT assume immigration eligibility, tax residency, or universal international tax compliance — owner-only private confirmations only.
+
+### Bundles — FINAL mapping (approved, not proposed)
+
+- Parents' Legacy — 01 The Woman Before Mom + 02 The Man Before Dad, $16.99. Saving $2.99 vs $19.98 individual.
+- Grandparents' Legacy — 03 Her Lifetime of Memories + 04 A Life Worth Remembering, $16.99. Retained as 03+04; grandparent audience made clear through the bundle description, not a title change.
+- Generations & New Beginnings — 05 The Stories That Connect Us + 06 Your First Thousand Days, $16.99. Saving $2.99.
+- Heritage Collection — 01+02+03+04, $29.99. Saving $9.97 vs $39.96.
+- Complete Family Legacy Library — all 6, $39.99. Saving $19.95 vs $59.94. 912 pages, 384 prompts. FEATURED premium digital offer.
+- Bundles count SEPARATELY from the 100 original products.
+- Design: original book covers unchanged; gold bundle badge ONLY on separate promotional artwork.
+- Payhip = primary bundle platform (native bundles verified, 5 GB/file). Etsy packaging note (planning only, Etsy on hold): 5 files max, 20 MB/file; Complete Library does NOT fit as 6 PDFs — needs 3 ZIPs of 2, each ≤20 MB. Actual PDF sizes NOT yet measured.
+- Overlap warning required in every bundle listing: Heritage contains Parents' + Grandparents' in full; Complete contains all other bundles. Digital downloads non-refundable once downloaded.
+- Bundle net (verified formulas): $16.99 — Payhip keeps $15.35 (Etsy $14.93 planning); $29.99 — Payhip keeps $27.32 (Etsy $26.69); $39.99 — Payhip keeps $36.53 (Etsy $35.74). Bundles earn less per buyer than individual sales; they pay only if they lift conversion / order value.
+- Physical gift sets DEFERRED to Phase 2 (Lulu Direct, BookVault). Do NOT introduce Shopify / WooCommerce / Wix solely for physical bundles.
+
+### KDP submission calendar — relative weeks
+
+- Limit 2 new titles/format/week, reset Sunday 00:00 UTC. Low-content review 3–4 weeks. Payout ~60 days after month-end.
+- Week 1: 01 + 02 paperback (no exact title conflicts). Gates: ink type, low-content classification, editorial, AI provenance recorded, KDP account, commercial eligibility confirmed privately.
+- Week 2: 06 (after prompt-pair fix) + 03 (after title decision — legal review / subtitle or alternative, recommended The Memories She Kept).
+- Week 3 (earliest): 04 + 05 only after title decisions. 04 CONFLICT (Beth Banning, 2016) — do not submit bare; recommended A Life Worth Honoring. 05 CONFLICT (Jack Ricchiuto, 2009) — do not submit bare; recommended The Stories That Hold Us Together.
+- Hardcover deferred. No proof copy without owner approval (spend).
+- Payhip PDFs in parallel once file / licence / test download confirmed; not subject to KDP 2/week limit. Do not list 04/05 PDFs before title decision.
+
+### Fees (verified, Amazon.com, US, 152pp, 7x10, black ink)
+
+- Paperback $14.99: print $3.58, royalty $5.41, min $7.17.
+- Hardcover $24.99 deferred: print $8.23, royalty $6.76, min $13.72.
+- PDF $9.99: Payhip Free keeps $8.90; Etsy keeps $8.59 (planning only).
+- Colour warning: if interiors are colour, prices break — premium colour paperback royalty −$4.16 at $14.99. Confirm black ink per manuscript.
+- Low-content: no free KDP ISBN, tick Low-content box or rejected, no Expanded Distribution / Series / Look Inside without own ISBN.
+
+### Title alternatives — options only, no title changed
+
+- (a) Her Lifetime of Memories: The Memories She Kept; Her Years, Her Voice; Her Story, Kept for Generations; The Life She Lived, Remembered; A Lifetime in Her Words. Recommended: The Memories She Kept.
+- (b) A Life Worth Remembering (CONFLICT): A Life Worth Honoring; The Life We Remember Together; A Life, Remembered Together; Lives Worth Remembering; Worth Remembering. Recommended: A Life Worth Honoring.
+- (c) The Stories That Connect Us (CONFLICT): The Stories That Hold Us Together; Connected by Story; Our Stories, Our Connection; Stories We Share, Lives We Keep; The Ties That Tell Us. Recommended: The Stories That Hold Us Together.
+- Exact-phrase web searches only — NOT trademark clearance. USPTO tmsearch still pending for all titles + HanuMadeStudio.
+
+### AI disclosure + provenance
+
+- KDP: disclosure REQUIRED for all 6 (text + images, not translations).
+- Payhip: no AI-specific rule found (re-verify at setup); disclose in product description as practice.
+- Etsy: disclosure required in listing + real unedited photo; functional instructions grey area — Etsy ON HOLD pending eligibility confirmation.
+- Provenance register: tool(s), version/date, human contributions, commercial rights — all UNKNOWN until owner records them. Do not claim copyright in AI-generated material; do not list AI as author.
+- AI provenance owner-confirmed Dec 4: all six manuscripts, covers and interior artwork were developed using generative AI.
+
+### Policies (drafts — full text in consolidation pack)
+
+- Licence: Personal Use Only — print at home / local shop for own household and the family member the book is about; no sharing, resale, redistribution, commercial use, or AI training; no PLR/MRR; non-refundable once downloaded.
+- Privacy: no checkout / payment storage on hanumadestudio.com; marketplaces process orders under their own policies; support mail only.
+- Terms: storefront = discovery; KDP print + Payhip digital; prices as listed at purchase; AI disclosure; titles 04/05 under known conflicts.
+- Refund: digital non-refundable once downloaded; defective file = replacement; print refunds via Amazon.
+- Support: contact@hanumadestudio.com, single route; draft target acknowledge 2 business days, resolve/update 5 business days (owner to confirm).
+
+### Consolidated owner-action checklist (exact owner actions only)
+
+- Domain/Workspace: A1 verify domain by Dec 19, 2026 (link in hanumabathini@gmail.com); A2 confirm Dec 4 recovery-phone change; A3 Workspace keep/cancel — trial ends Dec 18, 2026, first billing Jan 1, 2027; A4 approve/decline DMARC (production DNS change); A5 send/receive test; A6 note HTTPS re-check result.
+- Titles/legal: B1 USPTO tmsearch all 6 + HanuMadeStudio; B2 03 legal review / subtitle / alternative; B3 04 retitle/subtitle/legal decision; B4 05 retitle/subtitle/legal decision; B5 clear 01/02/06.
+- AI provenance: C1–C3 record tool(s), human contributions, commercial rights per book + bundle-level work.
+- Ink/classification: D1 confirm black ink per manuscript; D2 confirm low-content classification per manuscript.
+- Editorial: E1 fix vol. 06 prompt pair; E2 editorial / reader test all 6; E3 hardcover wraps (deferred).
+- Accounts: F1 KDP sign-in / setup (owner-only); F2 Payhip sign-in / setup + eligibility verification; F3 Etsy ON HOLD; F4 commercial eligibility (private); F5 tax residency / international compliance (private).
+- Files/pricing: G1 measure PDF sizes; G2 confirm files / licence / test download; G3 approve bundle descriptions + badge artwork; G4 approve proof spend; G5 approve Etsy set-up fee if ever charged.
+- Policies: H1–H5 approve licence, privacy, terms, refund, support process.
+- Launch: I1 authorise Week 1 (01+02); I2 Week 2 (06+03); I3 Week 3 (04+05); I4 authorise Payhip digital launch; I5 decide Etsy eligibility timing.
+
+No spending, production DNS changes, or publication without approval. Research phase concluded. Next: account setup readiness and launch execution.
