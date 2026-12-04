@@ -1,0 +1,57 @@
+# One-time, lease-guarded release of the already validated root-domain export.
+name: Release verified Family Legacy preview
+on:
+  push:
+    branches: [site-source]
+    paths: ['.github/workflows/release-family-legacy-pages.yml']
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: family-legacy-one-time-pages-release
+  cancel-in-progress: false
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      EXPECTED_MAIN: d12bb3a51eeb34ade7c0e371a13d1d5d030d5851
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/download-artifact@v4
+        with:
+          name: static-export-domain-1
+          path: out
+          github-token: ${{ github.token }}
+          run-id: 47402327530
+      - name: Check approved export and existing target
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch origin main
+          test "$(git rev-parse origin/main)" = "$EXPECTED_MAIN"
+          test "$(git show origin/main:CNAME)" = "hanumadestudio.com"
+          node scripts/verify-family-legacy.mjs --export
+          test "$(find out/editions -name index.html | wc -l)" -eq 30
+          test -f out/index.html
+          test -f out/shop/index.html
+          test -f out/.nojekyll
+          if grep -q '/HanuMadeStudio/_next/' out/index.html; then exit 1; fi
+          diff -qr public/family-legacy out/family-legacy --exclude=index.html --exclude=index.txt --exclude='__next*'
+      - name: Fast-forward existing static export branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          target="$RUNNER_TEMP/hms-static-release"
+          git worktree add --detach "$target" "$EXPECTED_MAIN"
+          rsync -a --delete --exclude=.git --exclude=CNAME out/ "$target/"
+          test "$(cat "$target/CNAME")" = "hanumadestudio.com"
+          git -C "$target" config user.name "github-actions[bot]"
+          git -C "$target" config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C "$target" add -A
+          git -C "$target" diff --cached --stat
+          git -C "$target" commit -m "Deploy verified Family Legacy pre-release root-domain export"
+          git -C "$target" push origin HEAD:refs/heads/main
+          git -C "$target" rev-parse HEAD
