@@ -1,0 +1,12 @@
+PASS 15 products, 10 distinct wellness topics
+PASS Every product has a dedicated route
+PASS All 30 HTML pages have valid local static asset references
+PASS Cart groups matching variants and separates different variants
+PASS Inventory cap rejects over-order
+PASS Coupon, physical shipping and tax totals
+PASS Digital-only order has no shipping
+PASS Free physical shipping threshold after discount
+PASS Local state and stock calculations
+PASS HTML escaping for customer-entered values
+PASS 3 valid PDF template headers
+11 checks passed. Browser E2E not executed (administrator policy blocked Chromium navigation).
