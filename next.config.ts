@@ -1,14 +1,14 @@
 import type { NextConfig } from "next";
 
-/**
- * Static export for GitHub Pages: the site is served from
- * https://hanumabathini.github.io/HanuMadeStudio/, so every route and asset
- * lives under that base path. `npm run build` writes the site to ./out.
+/** Preserve the existing project Pages URL unless the approved root-domain build is requested.
+ * HMS_DOMAIN_BUILD=1 npm run build produces a root-path export.
+ * This setting does not configure DNS or change the deployed branch.
  */
+const basePath = process.env.HMS_DOMAIN_BUILD === "1" ? "" : "/HanuMadeStudio";
 const nextConfig: NextConfig = {
   output: "export",
-  basePath: "/HanuMadeStudio",
-  env: { NEXT_PUBLIC_BASE_PATH: "/HanuMadeStudio" },
+  basePath,
+  env: { NEXT_PUBLIC_BASE_PATH: basePath },
   trailingSlash: true,
   images: { unoptimized: true },
   reactStrictMode: true,
