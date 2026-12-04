@@ -32,9 +32,10 @@ export function SiteHeader() {
         <span className="grid h-8 w-8 place-items-center border border-bone/70 font-serif text-[15px] leading-none">HS</span>
         <span className="font-serif text-[21px] leading-none tracking-[-0.005em] max-md:hidden">Hanumade Studio</span>
       </Link>
-      <nav className="pointer-events-auto relative flex items-center gap-7 font-mono text-[11px] uppercase tracking-[0.2em] max-md:gap-5">
+      <nav className="pointer-events-auto relative flex items-center gap-7 font-mono text-[11px] uppercase tracking-[0.2em] max-md:gap-3">
         {item("/", "Reading room")}
         {item("/shop", "Shop")}
+        {item("/family-legacy", "Legacy")}
       </nav>
     </header>
   );
