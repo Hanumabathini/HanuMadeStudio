@@ -7,7 +7,8 @@ import { damp, damp3 } from "maath/easing";
 import { MathUtils, Object3D, type Group, type SpotLight } from "three";
 import { TRIM, type Edition } from "@/lib/catalogue";
 import { lensToFov } from "@/lib/beats";
-import { reducedMotion } from "@/lib/stores";
+import { bookAnim, reducedMotion } from "@/lib/stores";
+import { BookOpener } from "@/components/canvas/BookOpener";
 import { Edition3D } from "@/components/canvas/Edition3D";
 import { useStudio } from "@/components/canvas/materials";
 import { StageCanvas } from "./StageCanvas";
@@ -33,6 +34,7 @@ export function EditionStage({ edition, className }: { edition: Edition; classNa
     let yaw0 = 0;
     const down = (e: PointerEvent) => {
       if (e.pointerType === "touch") return; // touch scrolls the page; the book breathes instead
+      if ((e.target as HTMLElement).closest("button,a")) return;
       drag.current.active = true;
       x0 = e.clientX;
       yaw0 = drag.current.yaw;
@@ -72,7 +74,7 @@ function EditionSet({ edition, drag }: { edition: Edition; drag: React.RefObject
   const key = useRef<SpotLight>(null);
   const camera = useThree((st) => st.camera);
   const size = useThree((st) => st.size);
-  const [, H] = TRIM[edition.format];
+  const [, H, D] = TRIM[edition.format];
   const floor = -0.55;
   const start = useRef<number | null>(null);
   const still = reducedMotion.get();
@@ -97,8 +99,11 @@ function EditionSet({ edition, drag }: { edition: Edition; drag: React.RefObject
     const intro = still ? 1 : MathUtils.smootherstep(t, 0.15, 2.2);
     const g = book.current;
     if (g) {
-      const idle = still || drag.current.active ? 0 : Math.sin(t * 0.45) * 0.12;
-      const turn = -Math.PI / 2 + (1 - intro) * 1.15 + drag.current.yaw + idle;
+      const o = bookAnim.o;
+      const idle = still || drag.current.active ? 0 : Math.sin(t * 0.45) * 0.12 * (1 - o);
+      const turn = -Math.PI / 2 + (1 - intro) * 1.15 + drag.current.yaw * (1 - 0.6 * o) + idle;
+      // Opening swings the cover out to the left: slide the book right so the spread stays centred.
+      g.position.x = (D / 2) * o;
       if (still) g.rotation.y = turn;
       else damp(g.rotation, "y", turn, 0.12, delta);
       g.position.y = floor + H / 2 + 0.002 - (1 - intro) * 0.35;
@@ -106,7 +111,7 @@ function EditionSet({ edition, drag }: { edition: Edition; drag: React.RefObject
     if (key.current) key.current.intensity = 26 * MathUtils.smoothstep(still ? 1 : t, 0, 1.6);
     const px = still ? 0 : state.pointer.x * 0.12;
     const py = still ? 0 : state.pointer.y * 0.06;
-    damp3(camera.position, [px, 0.12 + py, dist], 0.35, delta);
+    damp3(camera.position, [px, 0.12 + py, dist * (1 + bookAnim.o * (aspect < 0.8 ? 0.95 : 0.3))], 0.35, delta);
     camera.lookAt(0, floor + H * 0.52, 0);
   });
 
@@ -128,6 +133,7 @@ function EditionSet({ edition, drag }: { edition: Edition; drag: React.RefObject
       <directionalLight position={[-3, 2.5, -2.5]} color="#cfe0e2" intensity={0.9} />
       <group ref={book} position={[0, floor + H / 2, 0]} rotation={[-0.04, -Math.PI / 2, 0]}>
         <Edition3D edition={edition} />
+        <BookOpener edition={edition} />
       </group>
       <RoundedBox args={[1.9, 0.07, 1.15]} radius={0.012} smoothness={3} position={[0, floor - 0.035, 0.05]} material={s.walnut} receiveShadow castShadow />
       <mesh position={[0, floor - 1.2, -0.2]} receiveShadow>

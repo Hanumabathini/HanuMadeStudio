@@ -105,7 +105,7 @@ export function Hud() {
       </div>
 
       {/* Bottom-right: camera metadata */}
-      <div className="absolute bottom-[3.5vh] right-[3vw] flex items-baseline gap-5 max-md:hidden font-mono text-[11px] uppercase tracking-[0.2em] text-bone/60 tabular-nums">
+      <div data-short-hide className="absolute bottom-[3.5vh] right-[3vw] flex items-baseline gap-5 max-md:hidden font-mono text-[11px] uppercase tracking-[0.2em] text-bone/60 tabular-nums">
         <span>
           Lens <span ref={lens} className="text-bone/90">35MM</span>
         </span>

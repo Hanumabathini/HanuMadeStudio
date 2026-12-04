@@ -58,3 +58,14 @@ if (typeof window !== "undefined") {
 
 /** Coarse device class for quality presets (not for layout — CSS owns that). */
 export const isSmallScreen = () => typeof window !== "undefined" && Math.min(window.innerWidth, window.innerHeight) < 600;
+
+/**
+ * The open book (reading room stand, product page stage). `spread` is the
+ * target spread; the 3D book animates page turns toward it one leaf at a
+ * time. `count` is filled in once the pages are loaded.
+ */
+export type BookView = { open: boolean; spread: number; count: number; zoom: boolean };
+export const bookView = createStore<BookView>({ open: false, spread: 0, count: 0, zoom: false });
+export const setBook = (patch: Partial<BookView>) => bookView.set({ ...bookView.get(), ...patch });
+/** Per-frame openness 0→1 written by the 3D book (never read by React). */
+export const bookAnim = { o: 0 };

@@ -6,7 +6,7 @@ import { CatmullRomCurve3, PerspectiveCamera, Vector2, Vector3 } from "three";
 import { damp, damp2, damp3 } from "maath/easing";
 import { Line } from "@react-three/drei";
 import { SHOTS, adaptShotsForAspect, lensAt, lensToFov, progressToSplineU } from "@/lib/beats";
-import { reducedMotion } from "@/lib/stores";
+import { bookAnim, reducedMotion } from "@/lib/stores";
 import { scroll } from "@/lib/scroll-store";
 
 const PARALLAX_DEG = 2.5;
@@ -50,6 +50,16 @@ export function CameraRig({ showPaths = false }: { showPaths?: boolean }) {
     const u = progressToSplineU(scroll.progress, shots);
     posCurve.getPoint(u, goalPos.current);
     tgtCurve.getPoint(u, goalTgt.current);
+    // An open book on the stand is twice as wide: drift left and ease back so both pages sit in frame.
+    if (bookAnim.o > 0) {
+      const o = bookAnim.o;
+      const portrait = aspectBucket < 0.8;
+      goalPos.current.x -= (portrait ? 0.4 : 0.55) * o;
+      goalPos.current.z += (portrait ? 1.3 : 0.6) * o;
+      goalTgt.current.x -= 0.45 * o;
+      // Portrait: tilt up so the spread drops into the middle of the screen, above the controls.
+      if (portrait) goalTgt.current.y += 0.75 * o;
+    }
 
     if (!initialised.current) {
       camera.position.copy(goalPos.current);

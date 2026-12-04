@@ -12,7 +12,7 @@ import { CATEGORIES, type Category, type Edition } from "./catalogue";
 export const INK = "#162C30";
 export const PAPER = "#F6F2EA";
 
-function makeCanvas(w: number, h: number) {
+export function makeCanvas(w: number, h: number) {
   const c = document.createElement("canvas");
   c.width = w;
   c.height = h;
@@ -57,7 +57,7 @@ export function inkFor(hex: string) {
   return luminance(hex) > 0.28 ? INK : PAPER;
 }
 
-function fonts() {
+export function fonts() {
   const cs = getComputedStyle(document.documentElement);
   return {
     serif: cs.getPropertyValue("--font-instrument-serif").trim() || "Georgia, serif",
@@ -65,14 +65,14 @@ function fonts() {
   };
 }
 
-function colorTexture(c: HTMLCanvasElement) {
+export function colorTexture(c: HTMLCanvasElement) {
   const t = new CanvasTexture(c);
   t.colorSpace = SRGBColorSpace;
   t.anisotropy = 8;
   return t;
 }
 
-function wrapLines(ctx: CanvasRenderingContext2D, text: string, maxW: number) {
+export function wrapLines(ctx: CanvasRenderingContext2D, text: string, maxW: number) {
   const words = text.split(" ");
   const lines: string[] = [];
   let line = "";
@@ -88,7 +88,7 @@ function wrapLines(ctx: CanvasRenderingContext2D, text: string, maxW: number) {
 }
 
 /** One line-art motif per category: the shelf reads as a system, not 24 one-offs. */
-function motif(ctx: CanvasRenderingContext2D, cat: Category, x: number, y: number, w: number, h: number, fg: string) {
+export function motif(ctx: CanvasRenderingContext2D, cat: Category, x: number, y: number, w: number, h: number, fg: string) {
   ctx.save();
   ctx.strokeStyle = fg;
   ctx.fillStyle = fg;

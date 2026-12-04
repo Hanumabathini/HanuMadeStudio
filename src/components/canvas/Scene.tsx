@@ -8,6 +8,7 @@ import { MACRO_CATEGORY, PLACEMENTS, STAND, WALL } from "@/lib/shelf-layout";
 import { EDITIONS } from "@/lib/catalogue";
 import { anchorObjects, loadProgress, reducedMotion, selectedEdition } from "@/lib/stores";
 import { StudioMaterials, useStudio } from "./materials";
+import { BookOpener } from "./BookOpener";
 import { Edition3D } from "./Edition3D";
 import { Shelf } from "./Shelf";
 import { ReadingNook } from "./ReadingNook";
@@ -177,5 +178,10 @@ function StandBook({ id }: { id: string }) {
     g.quaternion.copy(tmp.wob).multiply(tmp.q);
   });
 
-  return <Edition3D ref={ref} edition={edition} />;
+  return (
+    <group ref={ref}>
+      <Edition3D edition={edition} />
+      <BookOpener edition={edition} />
+    </group>
+  );
 }

@@ -8,6 +8,7 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   output: "export",
   basePath: "/HanuMadeStudio",
+  env: { NEXT_PUBLIC_BASE_PATH: "/HanuMadeStudio" },
   trailingSlash: true,
   images: { unoptimized: true },
   reactStrictMode: true,

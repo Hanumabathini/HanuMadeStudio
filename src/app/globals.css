@@ -39,3 +39,12 @@ html.lenis, html.lenis body { height: auto; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
 }
+
+/* Phones held sideways: very little height, so the editorial blocks compact. */
+@media (max-height: 520px) and (orientation: landscape) {
+  [data-short-h] { font-size: clamp(24px, 9vh, 40px) !important; }
+  [data-short-hide] { display: none !important; }
+  [data-short-tight] { margin-top: 0.4rem !important; margin-bottom: 0.4rem !important; }
+  [data-short-p] { font-size: 12px !important; line-height: 1.5 !important; margin-top: 0.6rem !important; }
+  [data-short-row] { padding-top: 4px !important; padding-bottom: 4px !important; }
+}

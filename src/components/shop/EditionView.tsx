@@ -11,6 +11,9 @@ import { PageScroll } from "@/providers/PageScroll";
 import { Curtain, SiteFooter, SiteHeader, useReveal } from "@/components/site/SiteChrome";
 import { BuyPanel } from "./BuyPanel";
 import { CoverImage } from "./CoverImage";
+import { BookControls } from "@/components/book/BookControls";
+import { LookInside } from "@/components/book/LookInside";
+import { setBook } from "@/lib/stores";
 
 const EditionStage = dynamic(() => import("@/components/stage/EditionStage").then((m) => m.EditionStage), { ssr: false });
 
@@ -30,6 +33,10 @@ export function EditionView({ id }: { id: string }) {
   const root = useRef<HTMLElement>(null);
   const title = useRef<HTMLHeadingElement>(null);
   useReveal(root, [id]);
+  useEffect(() => {
+    setBook({ open: false, spread: 0, zoom: false, count: 0 });
+    return () => setBook({ open: false, spread: 0, zoom: false, count: 0 });
+  }, [id]);
 
   useEffect(() => {
     if (reducedMotion.get()) return;
@@ -44,19 +51,22 @@ export function EditionView({ id }: { id: string }) {
     <PageScroll>
       <SiteHeader />
       <main ref={root} className="relative text-bone">
-        <div className="md:grid md:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)]">
+        <div className="lg:grid lg:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)]">
           {/* Stage */}
-          <div className="relative h-[64svh] md:sticky md:top-0 md:h-svh">
+          <div className="relative h-[64svh] lg:sticky lg:top-0 lg:h-svh">
             <EditionStage edition={edition} className="absolute inset-0" />
-            <div className="pointer-events-none absolute bottom-[4vh] left-[3vw] flex items-center gap-4 font-mono text-[10px] uppercase tracking-[0.2em] text-bone/50 max-md:left-5">
+            <div className="pointer-events-none absolute bottom-[4vh] left-[3vw] flex items-center gap-4 font-mono text-[10px] uppercase tracking-[0.2em] text-bone/50 max-lg:hidden">
               <span className="tabular-nums">No. {String(index + 1).padStart(2, "0")} / {EDITIONS.length}</span>
               <span className="h-px w-8 bg-bone/30" />
-              <span className="max-md:hidden">Drag to turn</span>
+              <span className="max-lg:hidden">Drag to turn</span>
+            </div>
+            <div className="absolute bottom-[4vh] right-[3vw] max-lg:inset-x-0 max-lg:bottom-4 max-lg:flex max-lg:justify-center">
+              <BookControls edition={edition} tone="glass" />
             </div>
           </div>
 
           {/* Copy column */}
-          <div className="relative px-[4vw] pb-24 pt-[18vh] max-md:px-5 max-md:pt-10">
+          <div className="relative px-[4vw] pb-24 pt-[18vh] max-lg:px-5 max-lg:pt-10">
             <nav aria-label="Breadcrumb" className="mb-8 font-mono text-[10px] uppercase tracking-[0.2em] text-bone/50">
               <Link href="/shop" className="hover:text-bone">Shop</Link>
               <span className="mx-3 text-bone/25">/</span>
@@ -84,6 +94,8 @@ export function EditionView({ id }: { id: string }) {
               <BuyPanel edition={edition} />
             </section>
 
+            <LookInside edition={edition} />
+
             <section aria-labelledby="inside" className="mt-16" data-reveal>
               <h2 id="inside" className="mb-5 font-mono text-[10px] uppercase tracking-[0.2em] text-bone/55">What&apos;s inside</h2>
               <ul className="border-t border-bone/15">
@@ -109,7 +121,7 @@ export function EditionView({ id }: { id: string }) {
         </div>
 
         {/* More from this shelf */}
-        <section aria-labelledby="more" className="border-t border-bone/15 px-[6vw] py-24 max-md:px-5">
+        <section aria-labelledby="more" className="border-t border-bone/15 px-[6vw] py-24 max-lg:px-5">
           <div className="mb-12 flex items-end justify-between gap-6" data-reveal>
             <h2 id="more" className="font-serif text-[clamp(34px,4vw,64px)] leading-[0.95] tracking-[-0.015em]">
               More from <em className="italic text-tungsten">this shelf</em>
@@ -118,7 +130,7 @@ export function EditionView({ id }: { id: string }) {
               All 30 editions
             </Link>
           </div>
-          <ul className="grid grid-cols-2 gap-x-6 gap-y-12 md:grid-cols-4">
+          <ul className="grid grid-cols-2 gap-x-6 gap-y-12 lg:grid-cols-4">
             {shelf.map((e) => (
               <li key={e.id} data-reveal>
                 <Link href={`/editions/${e.id}`} className="group block">
@@ -141,7 +153,7 @@ export function EditionView({ id }: { id: string }) {
             <Link
               key={e.id}
               href={`/editions/${e.id}`}
-              className={`group px-[6vw] py-14 max-md:px-5 ${i === 1 ? "border-l border-bone/15 text-right" : ""}`}
+              className={`group px-[6vw] py-14 max-lg:px-5 ${i === 1 ? "border-l border-bone/15 text-right" : ""}`}
             >
               <div className="font-mono text-[10px] uppercase tracking-[0.2em] text-bone/45">{i === 0 ? "← Previous" : "Next →"}</div>
               <div className="mt-3 font-serif text-[clamp(22px,2.6vw,40px)] leading-tight transition-colors group-hover:text-tungsten">{e.title}</div>
@@ -150,10 +162,10 @@ export function EditionView({ id }: { id: string }) {
         </nav>
       </main>
       <SiteFooter />
-      <div aria-hidden className="h-20 md:hidden" />
+      <div aria-hidden className="h-20 lg:hidden" />
 
       {/* Phone: sticky price bar */}
-      <div className="fixed inset-x-0 bottom-0 z-30 flex items-center justify-between gap-4 border-t border-bone/15 bg-obsidian/90 px-5 py-3 backdrop-blur md:hidden">
+      <div className="fixed inset-x-0 bottom-0 z-30 flex items-center justify-between gap-4 border-t border-bone/15 bg-obsidian/90 px-5 py-3 backdrop-blur lg:hidden">
         <div className="min-w-0">
           <div className="truncate font-serif text-[18px] leading-tight">{edition.title}</div>
           <div className="font-mono text-[10px] uppercase tracking-[0.16em] text-bone/50">From {money(from)}</div>

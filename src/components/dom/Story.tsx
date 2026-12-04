@@ -29,7 +29,7 @@ export function Story() {
 
 export function Kicker({ children }: { children: ReactNode }) {
   return (
-    <div className="mb-6 flex items-center gap-4 font-mono text-[11px] uppercase tracking-[0.22em] text-bone/70">
+    <div data-short-tight className="mb-6 flex items-center gap-4 font-mono text-[11px] uppercase tracking-[0.22em] text-bone/70">
       <span data-fade>{children}</span>
       <span data-rule className="h-px w-12 bg-bone/50" />
     </div>
@@ -38,7 +38,7 @@ export function Kicker({ children }: { children: ReactNode }) {
 
 export function Headline({ lines, className = "" }: { lines: ReactNode[]; className?: string }) {
   return (
-    <h2 className={`font-serif font-normal leading-[0.94] tracking-[-0.015em] ${className}`}>
+    <h2 data-short-h className={`font-serif font-normal leading-[0.94] tracking-[-0.015em] ${className}`}>
       {lines.map((l, i) => (
         <span key={i} className="block overflow-hidden pb-[0.08em]">
           <span data-line className="block will-change-transform">
@@ -95,7 +95,7 @@ function Establishing() {
     <Block beat={0} side="right" window={W1} className="w-[min(40vw,560px)]">
       <Kicker>Hanumade Studio — The reading room</Kicker>
       <Headline className="text-[clamp(44px,5.6vw,96px)]" lines={["Thoughtful paper", <>for quiet, <Em>useful</Em></>, "moments."]} />
-      <p data-fade className="mt-8 max-w-[40ch] text-[15px] leading-[1.65] text-bone/75 max-md:mt-5 max-md:text-[14px]">
+      <p data-fade data-short-p className="mt-8 max-w-[40ch] text-[15px] leading-[1.65] text-bone/75 max-md:mt-5 max-md:text-[14px]">
         Coloring books, planners, journals, workbooks and digital tools — thirty editions on one wall, each made for a
         specific person and a specific job.
       </p>
@@ -140,7 +140,7 @@ function Macro() {
       <Block beat={2} side="left" window={W3} className="w-[min(34vw,470px)]">
         <Kicker>03 — Paper &amp; binding</Kicker>
         <Headline className="text-[clamp(40px,4.8vw,84px)]" lines={["Made to be", <><Em>opened</Em>, not</>, "admired."]} />
-        <p data-fade className="mt-8 max-w-[38ch] text-[15px] leading-[1.65] text-bone/75">
+        <p data-fade data-short-p className="mt-8 max-w-[38ch] text-[15px] leading-[1.65] text-bone/75">
           Spiral planners fold back on themselves, cloth journals close with an elastic band, and the digital editions
           arrive as files you can edit and print at home.
         </p>
