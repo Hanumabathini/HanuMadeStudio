@@ -127,7 +127,10 @@ Do not change approved titles or designs without owner approval.
   disclose AI-generated text, images or translations at publication/republication,
   including cover and interior art, even after substantial edits. AI-assisted content
   (human-created, AI only edited/refined/brainstormed) needs no disclosure. AI provenance
-  per Family Legacy book is UNVERIFIED — record it before KDP setup.
+  is RESOLVED — owner confirmed Dec 4, 2026: manuscripts, cover illustrations and
+  interior artwork for all six Family Legacy books were developed using generative AI.
+  Therefore KDP AI disclosure is REQUIRED for each book at publication (AI-generated
+  text, cover art, and interior art).
 - ISBN (https://kdp.amazon.com/en_US/help/topic/GTJ8LBXL6Z4WV5QX and
   https://kdp.amazon.com/en_US/help/topic/GGE5T76TWKA85DJM): free KDP ISBN only for
   paperback/hardcover, imprint "Independently published", KDP-only. Low-content books
@@ -160,14 +163,16 @@ Do not change approved titles or designs without owner approval.
 
 ## Pricing — Family Legacy, per title (black ink, 152pp, 7×10, Amazon.com)
 
-- Paperback print $3.58. $12.99 → $4.21 royalty; $14.99 → $5.41 (recommended);
+- Fixed launch prices (owner-confirmed Dec 4, 2026): Paperback $14.99; Hardcover
+  $24.99; Digital PDF $9.99; ISBN budget $0.
+- Paperback print $3.58. $12.99 → $4.21 royalty; $14.99 → $5.41 (fixed launch price);
   $16.99 → $6.61. $7.00 → −$0.08 (loss, below KDP minimum list $7.17) — do not use.
   $7.99 → $0.41. Existing store $7 paperbacks are below the $9.99 60% threshold —
   reprice to $9.99+ before any KDP launch (owner decision).
 - Hardcover print $8.23. $12.99 → −$0.44; $14.99 → $0.76; $16.99 → $1.96;
-  $19.99 → $3.76; $24.99 → $6.76. Minimum list $13.72. Defer hardcover until
+  $19.99 → $3.76; $24.99 → $6.76 (fixed launch price). Minimum list $13.72. Defer hardcover until
   paperback + PDF prove; wraps are provisional.
-- Digital PDF: $9.99 recommended. Etsy keeps $8.59 (fees $1.40); Payhip Free keeps
+- Digital PDF: $9.99 (fixed launch price). Etsy keeps $8.59 (fees $1.40); Payhip Free keeps
   $8.90 (fees $1.09, at 5% + 2.9% + $0.30). At $12.99: Etsy keeps $11.30, Payhip
   keeps $11.66.
 - KDP goal daily planner (separate product, 120pp, 8.5×11, black ink): print $3.04;
@@ -180,7 +185,10 @@ Do not change approved titles or designs without owner approval.
 - Check title/series/brand rights and record evidence, especially identical existing
   titles A Life Worth Remembering and The Stories That Connect Us; no legal clearance
   asserted. Check https://tmsearch.uspto.gov/ .
-- Record AI provenance per book; disclose AI-generated content to KDP accurately.
+- AI provenance RESOLVED (owner confirmed Dec 4, 2026): manuscripts, cover illustrations
+  and interior artwork for all six Family Legacy books were developed using generative AI;
+  disclose AI-generated content to KDP accurately — KDP AI disclosure is REQUIRED for
+  each book at publication (AI-generated text, cover art, and interior art).
 - Confirm interior ink type and low-content classification per manuscript.
 - Independent editorial review and reader testing; audit found one near-verbatim prompt
   pair in volume 06 (Your First Thousand Days) for human review.
@@ -204,14 +212,14 @@ Do not change approved titles or designs without owner approval.
 | GitHub Pages HTTPS (cert + Enforce HTTPS) | Pending — time-based | None now; re-check ~12:53 CT Dec 4 |
 | Commercial activity authorisation | Pending | Owner confirms privately |
 | Title legal review (#4, #5; USPTO all 6) | Pending | Owner / counsel |
-| AI provenance per book | Blocked — unknown | Owner/editor records per title |
+| AI provenance per book | Resolved — owner confirmed Dec 4, 2026: manuscripts, cover illustrations and interior artwork for all six Family Legacy books were developed using generative AI; KDP AI disclosure REQUIRED for each book at publication | Owner/editor discloses at KDP publication |
 | Interior ink + low-content classification | Blocked — unknown | Owner/editor confirms per manuscript |
 | Editorial review; vol. 06 prompt pair | Pending | Owner/editor fixes |
 | Hardcover wraps | Pending — provisional | Owner/designer finalises |
 | KDP account (identity/tax/bank/2SV) | Not started — owner-only | Owner |
 | Etsy shop (bank/card/Persona ID/set-up fee) | Not started — owner-only | Owner |
 | Payhip store (Stripe/PayPal, 2FA) | Not started — owner-only | Owner |
-| Draft listings / descriptions / keywords | Ready to draft | Agent, after ink/classification/AI answers |
+| Draft listings / descriptions / keywords | Ready to draft | Agent, after ink/classification answers |
 | Proof copies | Blocked — spend | Owner approves spend |
 | Publication (any format/title) | Blocked — gates above | Owner approval only |
 
