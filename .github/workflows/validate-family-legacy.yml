@@ -1,0 +1,42 @@
+name: Validate Family Legacy static builds
+on:
+  workflow_dispatch:
+  push:
+    branches: [site-source]
+    paths:
+      - 'src/**'
+      - 'public/**'
+      - 'scripts/**'
+      - 'next.config.ts'
+      - 'package*.json'
+      - '.github/workflows/validate-family-legacy.yml'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        root-domain: ['0', '1']
+    env:
+      HMS_DOMAIN_BUILD: ${{ matrix.root-domain }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: node scripts/verify-family-legacy.mjs
+      - run: npm run typecheck
+      - run: npm run build
+      - run: node scripts/verify-family-legacy.mjs --export
+      - name: Archive verified static export (not deployed)
+        uses: actions/upload-artifact@v4
+        with:
+          name: static-export-domain-${{ matrix.root-domain }}
+          path: out/
+          include-hidden-files: true
+          retention-days: 7
