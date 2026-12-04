@@ -3,15 +3,20 @@
 Status as of 2026-12-04: pre-release. Owner approval required before commercial launch. Muse is requested to coordinate account setup and keep a dated evidence log; this document does not itself authorize spending, signing legal terms, or publication.
 
 ## Scope
-HanuMadeStudio uses third-party print-on-demand and digital delivery, never self-printing, stock or shipping. Canonical website: https://hanumabathini.github.io/HanuMadeStudio/ . Source branch: site-source; deployed static export: main. Preserve cinematic design and the existing 30 editions.
+HanuMadeStudio uses third-party print-on-demand and digital delivery, never self-printing, stock or shipping. Current deployment: https://hanumabathini.github.io/HanuMadeStudio/ . Intended canonical domain: https://hanumadestudio.com/ (purchased 2026-12-04; owner confirmed; DNS, HTTPS and deployment not verified). Source branch: site-source; deployed static export: main. Preserve cinematic design and the existing 30 editions.
 First release: Family Legacy (six titles, 152 pages each, 7 x 10 inches, 64 prompts each). Working titles: The Woman Before Mom; The Man Before Dad; Her Lifetime of Memories; A Life Worth Remembering; The Stories That Connect Us; Your First Thousand Days. 912 pages and 384 prompts checked internally, not independent approval. Covers resampled to 300 PPI; hardcover wraps provisional. No confirmed marketplace sales or publication.
 
 ## Account setup order
-1. Owner creates dedicated Gmail (brand inbox planned, not verified). Use it consistently after confirmation. Owner enables MFA and recovery. No passwords, OTPs, recovery codes, tax IDs, identity documents, or bank details in GitHub/Notion.
+1. Owner confirmed purchase of hanumadestudio.com via Google Workspace on 2026-12-04, registered through Squarespace Domains, and creation of the business contact address contact@hanumadestudio.com. This replaces the proposed separate Gmail inbox for new business registrations. Email delivery, domain verification and MFA status are unverified. Owner completes security setup privately; never store recovery addresses, credentials, OTPs, recovery codes, tax IDs, identity documents or bank details in GitHub/Notion. Check existing seller accounts before changing any login email.
 2. Check for an existing Amazon KDP account before opening one; do not create duplicates. https://kdp.amazon.com/ . Owner completes identity, legal name, tax interview and payout setup privately.
 3. Payhip https://payhip.com/ : configure digital storefront, draft products, connect an eligible payment provider only with owner approval. Etsy https://www.etsy.com/sell : verify eligibility and any setup/listing fees; owner must approve any spend before opening paid listings.
 4. Pinterest https://business.pinterest.com/ : establish brand profile and draft pins. Instagram/Facebook, Search Console and Analytics later as approved.
 5. Keep account status (not started / owner action / configured / verified), public store URL, date checked, blockers and next step in Notion. Never label a registration complete without evidence.
+
+## Custom domain cutover
+- Verify domain ownership in GitHub Pages, inspect current DNS and preserve all Google Workspace mail-related records. Follow current GitHub Pages and Squarespace DNS instructions for apex and www; verify both resolve to the intended existing deployment and HTTPS works.
+- Audit Next.js basePath, asset paths, canonical URLs and redirects for apex-domain hosting before switching production. Test the build on both applicable paths and preserve existing site design. Do not claim the custom domain is live until browser verification passes.
+- Check Google Workspace MX, SPF, DKIM and DMARC and send/receive a test message. Owner handles admin/security actions. Do not modify mail routing blindly.
 
 ## Release gates
 - Owner confirms commercial activity authorization, legal/tax eligibility and account ownership privately before sales. 
