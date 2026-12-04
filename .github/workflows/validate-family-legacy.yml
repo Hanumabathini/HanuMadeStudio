@@ -14,7 +14,7 @@ permissions:
   contents: read
 jobs:
   validate:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 25
     strategy:
       fail-fast: false
@@ -34,7 +34,7 @@ jobs:
       - run: npm run build
       - run: node scripts/verify-family-legacy.mjs --export
       - name: Install pinned browser test tooling
-        run: npm install --no-save --package-lock=false playwright@1.51.1
+        run: npm install --no-save --package-lock=false playwright@1.65.2
       - run: npx playwright install --with-deps chromium
       - run: node scripts/smoke-family-legacy.mjs
       - name: Archive verified static export (not deployed)
