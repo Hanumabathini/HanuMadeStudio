@@ -107,14 +107,16 @@ Do not change approved titles or designs without owner approval.
 
 ## Title / trademark checks — Dec 4, 2026 (web search; no legal clearance asserted)
 
+> Superseded note (Round 6, Dec 4, 2026): all six titles are RETAINED by owner decision Dec 4, 2026 — the "retitle" / "alternative title" options in the findings below are NOT live options. Legal review is of the retained titles only (a distinguishing subtitle is still possible). The Dec 4 findings are preserved below as the dated record.
+
 - The Woman Before Mom: no exact book found. Needs owner legal review.
 - The Man Before Dad: no exact book found. Needs owner legal review.
 - Her Lifetime of Memories: no exact title found; very close to "A Lifetime of Memories"
   (Eric Tokajer, 2026) and others. Conflict risk — legal review / distinguishing subtitle.
 - A Life Worth Remembering: CONFLICT FOUND — Beth Banning, WestBow Press, 2016,
-  ISBN 9781512737431 / 9781512737448. Owner legal review / retitle / subtitle decision.
+  ISBN 9781512737431 / 9781512737448. Owner legal review of the retained title / subtitle decision. [Retitle option superseded — titles retained by owner decision Dec 4, 2026.]
 - The Stories That Connect Us: CONFLICT FOUND — Jack Ricchiuto, CreateSpace, 2009,
-  ISBN 9781499381597. Owner legal review / retitle / subtitle decision.
+  ISBN 9781499381597. Owner legal review of the retained title / subtitle decision. [Retitle option superseded — titles retained by owner decision Dec 4, 2026.]
 - Your First Thousand Days: no exact book found; crowded concept (Thurow 2016;
   Srivastava 2026). Needs owner legal review.
 - USPTO Trademark Search (https://tmsearch.uspto.gov/) is interactive and was not run
@@ -331,7 +333,7 @@ Owner decisions Dec 4, 2026, 12:35 CT — supersede earlier multi-channel plans.
 ### Consolidated owner-action checklist (exact owner actions only)
 
 - Domain/Workspace: A1 verify domain by Dec 19, 2026 (link in hanumabathini@gmail.com); A2 confirm Dec 4 recovery-phone change; A3 Workspace keep/cancel — trial ends Dec 18, 2026, first billing Jan 1, 2027; A4 approve/decline DMARC (production DNS change); A5 send/receive test; A6 note HTTPS re-check result.
-- Titles/legal: B1 USPTO tmsearch all 6 + HanuMadeStudio; B2 03 legal review / subtitle / alternative; B3 04 retitle/subtitle/legal decision; B4 05 retitle/subtitle/legal decision; B5 clear 01/02/06.
+- Titles/legal: B1 USPTO tmsearch all 6 + HanuMadeStudio; B2 03 legal review of retained title / subtitle; B3 04 legal review of retained title / subtitle; B4 05 legal review of retained title / subtitle; B5 clear 01/02/06. (Retitle/alternative options superseded — all six titles retained by owner decision Dec 4, 2026.)
 - AI provenance: C1–C3 record tool(s), human contributions, commercial rights per book + bundle-level work.
 - Ink/classification: D1 confirm black ink per manuscript; D2 confirm low-content classification per manuscript.
 - Editorial: E1 fix vol. 06 prompt pair; E2 editorial / reader test all 6; E3 hardcover wraps (deferred).
