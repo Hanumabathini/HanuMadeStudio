@@ -292,10 +292,10 @@ Owner decisions Dec 4, 2026, 12:35 CT — supersede earlier multi-channel plans.
 
 - Limit 2 new titles/format/week, reset Sunday 00:00 UTC. Low-content review 3–4 weeks. Payout ~60 days after month-end.
 - Week 1: 01 + 02 paperback (no exact title conflicts). Gates: ink type, low-content classification, editorial, AI provenance recorded, KDP account, commercial eligibility confirmed privately.
-- Week 2: 06 (after prompt-pair fix) + 03 (after title decision — legal review / subtitle or alternative, recommended The Memories She Kept).
-- Week 3 (earliest): 04 + 05 only after title decisions. 04 CONFLICT (Beth Banning, 2016) — do not submit bare; recommended A Life Worth Honoring. 05 CONFLICT (Jack Ricchiuto, 2009) — do not submit bare; recommended The Stories That Hold Us Together.
+- Week 2: 06 (after prompt-pair fix) + 03 (after owner/counsel legal review of the retained title). Titles retained by owner decision Dec 4, 2026 — no rename.
+- Week 3 (earliest): 04 + 05 only after owner/counsel legal review of the retained titles. 04 CONFLICT (Beth Banning, 2016) — do not submit bare. 05 CONFLICT (Jack Ricchiuto, 2009) — do not submit bare. Titles retained by owner decision Dec 4, 2026; the proposed alternative titles are REJECTED — do not use.
 - Hardcover deferred. No proof copy without owner approval (spend).
-- Payhip PDFs in parallel once file / licence / test download confirmed; not subject to KDP 2/week limit. Do not list 04/05 PDFs before title decision.
+- Payhip PDFs in parallel once file / licence / test download confirmed; not subject to KDP 2/week limit. Do not list 04/05 PDFs before owner/counsel legal review of the retained titles.
 
 ### Fees (verified, Amazon.com, US, 152pp, 7x10, black ink)
 
@@ -307,9 +307,9 @@ Owner decisions Dec 4, 2026, 12:35 CT — supersede earlier multi-channel plans.
 
 ### Title alternatives — options only, no title changed
 
-- (a) Her Lifetime of Memories: The Memories She Kept; Her Years, Her Voice; Her Story, Kept for Generations; The Life She Lived, Remembered; A Lifetime in Her Words. Recommended: The Memories She Kept.
-- (b) A Life Worth Remembering (CONFLICT): A Life Worth Honoring; The Life We Remember Together; A Life, Remembered Together; Lives Worth Remembering; Worth Remembering. Recommended: A Life Worth Honoring.
-- (c) The Stories That Connect Us (CONFLICT): The Stories That Hold Us Together; Connected by Story; Our Stories, Our Connection; Stories We Share, Lives We Keep; The Ties That Tell Us. Recommended: The Stories That Hold Us Together.
+- (a) Her Lifetime of Memories: The Memories She Kept; Her Years, Her Voice; Her Story, Kept for Generations; The Life She Lived, Remembered; A Lifetime in Her Words. Not adopted — title retained by owner decision Dec 4, 2026; do not rename.
+- (b) A Life Worth Remembering (CONFLICT): A Life Worth Honoring; The Life We Remember Together; A Life, Remembered Together; Lives Worth Remembering; Worth Remembering. REJECTED by owner Dec 4, 2026 — do not use.
+- (c) The Stories That Connect Us (CONFLICT): The Stories That Hold Us Together; Connected by Story; Our Stories, Our Connection; Stories We Share, Lives We Keep; The Ties That Tell Us. REJECTED by owner Dec 4, 2026 — do not use.
 - Exact-phrase web searches only — NOT trademark clearance. USPTO tmsearch still pending for all titles + HanuMadeStudio.
 
 ### AI disclosure + provenance
