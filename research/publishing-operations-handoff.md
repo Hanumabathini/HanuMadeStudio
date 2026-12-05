@@ -49,6 +49,15 @@ A Life Worth Remembering; The Stories That Connect Us; Your First Thousand Days.
 to 300 PPI; hardcover wraps provisional. No confirmed marketplace sales or publication.
 Do not change approved titles or designs without owner approval.
 
+## Collection name — owner-approved Dec 4, 2026, 23:21 CT (CLEARANCE PENDING)
+
+- Approved collection name: **"The Family Story Shelf by HanuMade Studio"**. This is the specific replacement name, superseding "Family Legacy Collection" as the collection name. Recorded Round 7, Dec 5, 2026.
+- The six journal titles are UNCHANGED (01 The Woman Before Mom; 02 The Man Before Dad; 03 Her Lifetime of Memories; 04 A Life Worth Remembering; 05 The Stories That Connect Us; 06 Your First Thousand Days). The brand tagline is RETAINED: "Make space for the good things."
+- **CLEARANCE PENDING — trademark clearance NOT complete.** Preliminary web check (Round 7, Dec 5, 2026) found concurrent commercial use of the exact phrase "The Family Story Shelf" by Spence Heritage Press (myyounglearners.com, Mount Vernon, NY) as the shelf label for two children's picture books sold via Amazon; no exact-phrase USPTO record surfaced in web-mirror searches, but the USPTO wordmark search itself is still BLOCKED (tmsearch.uspto.gov returns only the JavaScript-app shell — no search run in Rounds 3, 4, 6 or 7). Preliminary findings are NOT formal clearance. Do NOT use the name as a commercial mark, in any live listing, on any cover, or at checkout until formal clearance is recorded.
+- Owner/counsel must run the live-browser USPTO wordmark search for "The Family Story Shelf" (exact phrase, then variants/sound-alikes, Class 16 + coordinated classes, live + dead marks) plus state and common-law checks if counsel advises, and give a written clearance decision. Add the name to checklist item B1.
+- Until clearance is recorded: use the name only in internal organizational/promotional records, each marked "clearance pending". Front covers keep their existing approved design (which carries "THE FAMILY LEGACY COLLECTION"); no collection-name change on covers. Full sync of the new name into production manuscripts, PDF interiors, listing images, archive manifests, Payhip listings, KDP metadata, and the website collection page is HELD for post-clearance sync (see Round 7 collection-name records).
+- "Family Legacy" as a series descriptor still appears in older lines of this handoff (first release, bundle pricing); those lines are NOT silently renamed — the full rename follows clearance.
+
 ## Account setup order
 
 1. Owner confirmed purchase of hanumadestudio.com via Google Workspace on 2026-12-04,
@@ -112,7 +121,7 @@ Do not change approved titles or designs without owner approval.
 - The Woman Before Mom: no exact book found. Needs owner legal review.
 - The Man Before Dad: no exact book found. Needs owner legal review.
 - Her Lifetime of Memories: no exact title found; very close to "A Lifetime of Memories"
-  (Eric Tokajer, 2026) and others. Conflict risk — legal review / distinguishing subtitle.
+  (David Hough, Keep Track Books, 2019, ISBN 9781794591738) and others. Conflict risk — legal review / distinguishing subtitle. [Attribution corrected Round 7, Dec 5, 2026: Round 6 verified the close match is David Hough, Keep Track Books, 19 Mar 2019 — the handoff's "Eric Tokajer (2026)" is corroborated nowhere.]
 - A Life Worth Remembering: CONFLICT FOUND — Beth Banning, WestBow Press, 2016,
   ISBN 9781512737431 / 9781512737448. Owner legal review of the retained title / subtitle decision. [Retitle option superseded — titles retained by owner decision Dec 4, 2026.]
 - The Stories That Connect Us: CONFLICT FOUND — Jack Ricchiuto, CreateSpace, 2009,
@@ -121,7 +130,7 @@ Do not change approved titles or designs without owner approval.
   Srivastava 2026). Needs owner legal review.
 - USPTO Trademark Search (https://tmsearch.uspto.gov/) is interactive and was not run
   in this check — owner must run wordmark searches for all six titles and for
-  HanuMadeStudio. No federal trademark clearance obtained.
+  HanuMadeStudio. No federal trademark clearance obtained. Add to the run: "The Family Story Shelf" (approved collection name Dec 4, 2026, 23:21 CT — CLEARANCE PENDING; see Collection name section).
 
 ## KDP / Etsy / Payhip rules — verified Dec 4, 2026
 
@@ -312,7 +321,7 @@ Owner decisions Dec 4, 2026, 12:35 CT — supersede earlier multi-channel plans.
 - (a) Her Lifetime of Memories: The Memories She Kept; Her Years, Her Voice; Her Story, Kept for Generations; The Life She Lived, Remembered; A Lifetime in Her Words. Not adopted — title retained by owner decision Dec 4, 2026; do not rename.
 - (b) A Life Worth Remembering (CONFLICT): A Life Worth Honoring; The Life We Remember Together; A Life, Remembered Together; Lives Worth Remembering; Worth Remembering. REJECTED by owner Dec 4, 2026 — do not use.
 - (c) The Stories That Connect Us (CONFLICT): The Stories That Hold Us Together; Connected by Story; Our Stories, Our Connection; Stories We Share, Lives We Keep; The Ties That Tell Us. REJECTED by owner Dec 4, 2026 — do not use.
-- Exact-phrase web searches only — NOT trademark clearance. USPTO tmsearch still pending for all titles + HanuMadeStudio.
+- Exact-phrase web searches only — NOT trademark clearance. USPTO tmsearch still pending for all titles + HanuMadeStudio + "The Family Story Shelf" (collection name).
 
 ### AI disclosure + provenance
 
@@ -333,7 +342,7 @@ Owner decisions Dec 4, 2026, 12:35 CT — supersede earlier multi-channel plans.
 ### Consolidated owner-action checklist (exact owner actions only)
 
 - Domain/Workspace: A1 verify domain by Dec 19, 2026 (link in hanumabathini@gmail.com); A2 confirm Dec 4 recovery-phone change; A3 Workspace keep/cancel — trial ends Dec 18, 2026, first billing Jan 1, 2027; A4 approve/decline DMARC (production DNS change); A5 send/receive test; A6 note HTTPS re-check result.
-- Titles/legal: B1 USPTO tmsearch all 6 + HanuMadeStudio; B2 03 legal review of retained title / subtitle; B3 04 legal review of retained title / subtitle; B4 05 legal review of retained title / subtitle; B5 clear 01/02/06. (Retitle/alternative options superseded — all six titles retained by owner decision Dec 4, 2026.)
+- Titles/legal: B1 USPTO tmsearch all 6 + HanuMadeStudio + "The Family Story Shelf" (collection name, clearance pending); B2 03 legal review of retained title / subtitle; B3 04 legal review of retained title / subtitle; B4 05 legal review of retained title / subtitle; B5 clear 01/02/06. (Retitle/alternative options superseded — all six titles retained by owner decision Dec 4, 2026.)
 - AI provenance: C1–C3 record tool(s), human contributions, commercial rights per book + bundle-level work.
 - Ink/classification: D1 confirm black ink per manuscript; D2 confirm low-content classification per manuscript.
 - Editorial: E1 fix vol. 06 prompt pair; E2 editorial / reader test all 6; E3 hardcover wraps (deferred).
