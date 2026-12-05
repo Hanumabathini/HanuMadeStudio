@@ -13,19 +13,34 @@ concurrency:
 jobs:
   release:
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    timeout-minutes: 25
     env:
-      EXPECTED_MAIN: d12bb3a51eeb34ade7c0e371a13d1d5d030d5851
+      EXPECTED_MAIN: 3242879252e2a9d07da34061eef78dc0895f1d07
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+      - name: Require successful validation of exact source merge
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          for attempt in $(seq 1 60); do
+            result=$(gh api repos/${{ github.repository }}/actions/runs/47451715753)
+            test "$(jq -r .head_sha <<< "$result")" = "2405408a76fdc43df8f0b1d24f4add25699569c1"
+            if [ "$(jq -r .status <<< "$result")" = completed ]; then
+              test "$(jq -r .conclusion <<< "$result")" = success
+              exit 0
+            fi
+            sleep 15
+          done
+          exit 1
       - uses: actions/download-artifact@v4
         with:
           name: static-export-domain-1
           path: out
           github-token: ${{ github.token }}
-          run-id: 47402327530
+          run-id: 47451715753
       - name: Check approved export and existing target
         shell: bash
         run: |
@@ -37,6 +52,9 @@ jobs:
           test "$(find out/editions -name index.html | wc -l)" -eq 30
           test -f out/index.html
           test -f out/shop/index.html
+          grep -q 'Thirty-six editions' out/shop/index.html
+          grep -q 'The Woman Before Mom' out/shop/index.html
+          grep -q 'Your First Thousand Days' out/shop/index.html
           test -f out/.nojekyll
           if grep -q '/HanuMadeStudio/_next/' out/index.html; then exit 1; fi
           diff -qr public/family-legacy out/family-legacy --exclude=index.html --exclude=index.txt --exclude='__next*'
