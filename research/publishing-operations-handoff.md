@@ -178,18 +178,16 @@ Do not change approved titles or designs without owner approval.
 - KDP goal daily planner (separate product, 120pp, 8.5×11, black ink): print $3.04;
   at $12.99 royalty $4.75. Low-content — no free ISBN.
 
-### Bundles — FINAL mapping (approved, not proposed)
+### Build Your Own Bundle — pricing (approved, not proposed)
 
-- Parents' Legacy — 01 The Woman Before Mom + 02 The Man Before Dad, $16.99. Saving $2.99 vs $19.98 individual.
-- Grandparents' Legacy — 03 Her Lifetime of Memories + 04 A Life Worth Remembering, $16.99. Retained as 03+04; grandparent audience made clear through the bundle description, not a title change.
-- Generations & New Beginnings — 05 The Stories That Connect Us + 06 Your First Thousand Days, $16.99. Saving $2.99.
-- Heritage Collection — 01+02+03+04, $29.99. Saving $9.97 vs $39.96.
-- Complete Family Legacy Library — all 6, $39.99. Saving $19.95 vs $59.94. 912 pages, 384 prompts. FEATURED premium digital offer.
+- Build Your Own Bundle — choose any 1–6 Family Legacy journals (digital PDF). One journal $9.99; 2 for $16.99; 3 for $23.99; 4 for $29.99; 5 for $34.99; 6 for $39.99.
+- Savings vs $9.99 each: 2 journals save $2.99; 3 save $5.98; 4 save $9.97; 5 save $14.96; 6 save $19.95. 6 journals = 912 pages, 384 prompts. 6 journals $39.99 is the FEATURED premium digital offer.
+- REPLACES the fixed bundles (owner-approved Dec 4, 2026 round 2): Parents' Legacy 01+02, Grandparents' Legacy 03+04, Generations & New Beginnings 05+06, Heritage Collection 01–04, Complete Family Legacy Library all 6 — all superseded; do not list fixed bundles.
 - Bundles count SEPARATELY from the 100 original products.
 - Design: original book covers unchanged; gold bundle badge ONLY on separate promotional artwork.
-- Payhip = primary bundle platform (native bundles verified, 5 GB/file). Etsy packaging note (planning only, Etsy on hold): 5 files max, 20 MB/file; Complete Library does NOT fit as 6 PDFs — needs 3 ZIPs of 2, each ≤20 MB. Actual PDF sizes NOT yet measured.
-- Overlap warning required in every bundle listing: Heritage contains Parents' + Grandparents' in full; Complete contains all other bundles. Digital downloads non-refundable once downloaded.
-- Bundle net (verified formulas): $16.99 — Payhip keeps $15.35 (Etsy $14.93 planning); $29.99 — Payhip keeps $27.32 (Etsy $26.69); $39.99 — Payhip keeps $36.53 (Etsy $35.74). Bundles earn less per buyer than individual sales; they pay only if they lift conversion / order value.
+- Payhip = primary bundle platform (native bundles verified, 5 GB/file). Etsy packaging note (planning only, Etsy on hold): 5 files max, 20 MB/file; a 6-journal Build Your Own Bundle does NOT fit as 6 PDFs — needs 3 ZIPs of 2, each ≤20 MB. Actual PDF sizes NOT yet measured.
+- No overlap warning needed: the buyer chooses each journal once; no fixed bundle contains another. Digital downloads non-refundable once downloaded.
+- Bundle net (same verified formulas as before — Payhip Free 5% + 2.9% + $0.30; Etsy 6.5% + $0.20 + 3% + $0.25): 1 journal $9.99 — Payhip keeps $8.90 (Etsy $8.59); 2 journals $16.99 — Payhip keeps $15.35 (Etsy $14.93); 3 journals $23.99 — Payhip keeps $21.79 (Etsy $21.26); 4 journals $29.99 — Payhip keeps $27.32 (Etsy $26.69); 5 journals $34.99 — Payhip keeps $31.93 (Etsy $31.22); 6 journals $39.99 — Payhip keeps $36.53 (Etsy $35.74). Bundles earn less per buyer than individual sales; they pay only if they lift conversion / order value.
 - Physical gift sets DEFERRED to Phase 2 (Lulu Direct, BookVault). Do NOT introduce Shopify / WooCommerce / Wix solely for physical bundles.
 
 ## Release gates
@@ -272,24 +270,22 @@ Owner decisions Dec 4, 2026, 12:35 CT — supersede earlier multi-channel plans.
 3. Etsy ON HOLD until guided journals are confirmed eligible under its updated AI-content policies. No Etsy shop or listing until then. Etsy figures below are planning only.
 4. hanumadestudio.com = official brand and product discovery website.
 5. ISBN budget $0. Publish without ISBN where eligible (low-content: no free KDP ISBN). Purchased ISBNs only if commercially justified + owner approves.
-6. Approved prices + 5 bundles retained: PB $14.99 / HC $24.99 deferred / PDF $9.99; bundles $16.99 / $16.99 / $16.99 / $29.99 / $39.99.
+6. Approved prices + Build Your Own Bundle: PB $14.99 / HC $24.99 deferred / PDF $9.99; Build Your Own Bundle 1–6 journals $9.99 / $16.99 / $23.99 / $29.99 / $34.99 / $39.99 (replaces the 5 fixed bundles, owner-approved Dec 4, 2026 round 2).
 7. KDP submission calendar respects 2 titles/format/week (see below).
 8. Draft licence, privacy policy, terms, refund policy + support process prepared — DRAFTS, not legal advice, owner approval required. Full drafts are in the Dec 4 consolidation pack.
 9. AI provenance register created — tool(s), version, human contributions and commercial rights are UNKNOWN until the owner records them. Nothing invented.
 10. Do NOT assume immigration eligibility, tax residency, or universal international tax compliance — owner-only private confirmations only.
 
-### Bundles — FINAL mapping (approved, not proposed)
+### Build Your Own Bundle — pricing (approved, not proposed)
 
-- Parents' Legacy — 01 The Woman Before Mom + 02 The Man Before Dad, $16.99. Saving $2.99 vs $19.98 individual.
-- Grandparents' Legacy — 03 Her Lifetime of Memories + 04 A Life Worth Remembering, $16.99. Retained as 03+04; grandparent audience made clear through the bundle description, not a title change.
-- Generations & New Beginnings — 05 The Stories That Connect Us + 06 Your First Thousand Days, $16.99. Saving $2.99.
-- Heritage Collection — 01+02+03+04, $29.99. Saving $9.97 vs $39.96.
-- Complete Family Legacy Library — all 6, $39.99. Saving $19.95 vs $59.94. 912 pages, 384 prompts. FEATURED premium digital offer.
+- Build Your Own Bundle — choose any 1–6 Family Legacy journals (digital PDF). One journal $9.99; 2 for $16.99; 3 for $23.99; 4 for $29.99; 5 for $34.99; 6 for $39.99.
+- Savings vs $9.99 each: 2 journals save $2.99; 3 save $5.98; 4 save $9.97; 5 save $14.96; 6 save $19.95. 6 journals = 912 pages, 384 prompts. 6 journals $39.99 is the FEATURED premium digital offer.
+- REPLACES the fixed bundles (owner-approved Dec 4, 2026 round 2): Parents' Legacy 01+02, Grandparents' Legacy 03+04, Generations & New Beginnings 05+06, Heritage Collection 01–04, Complete Family Legacy Library all 6 — all superseded; do not list fixed bundles.
 - Bundles count SEPARATELY from the 100 original products.
 - Design: original book covers unchanged; gold bundle badge ONLY on separate promotional artwork.
-- Payhip = primary bundle platform (native bundles verified, 5 GB/file). Etsy packaging note (planning only, Etsy on hold): 5 files max, 20 MB/file; Complete Library does NOT fit as 6 PDFs — needs 3 ZIPs of 2, each ≤20 MB. Actual PDF sizes NOT yet measured.
-- Overlap warning required in every bundle listing: Heritage contains Parents' + Grandparents' in full; Complete contains all other bundles. Digital downloads non-refundable once downloaded.
-- Bundle net (verified formulas): $16.99 — Payhip keeps $15.35 (Etsy $14.93 planning); $29.99 — Payhip keeps $27.32 (Etsy $26.69); $39.99 — Payhip keeps $36.53 (Etsy $35.74). Bundles earn less per buyer than individual sales; they pay only if they lift conversion / order value.
+- Payhip = primary bundle platform (native bundles verified, 5 GB/file). Etsy packaging note (planning only, Etsy on hold): 5 files max, 20 MB/file; a 6-journal Build Your Own Bundle does NOT fit as 6 PDFs — needs 3 ZIPs of 2, each ≤20 MB. Actual PDF sizes NOT yet measured.
+- No overlap warning needed: the buyer chooses each journal once; no fixed bundle contains another. Digital downloads non-refundable once downloaded.
+- Bundle net (same verified formulas as before — Payhip Free 5% + 2.9% + $0.30; Etsy 6.5% + $0.20 + 3% + $0.25): 1 journal $9.99 — Payhip keeps $8.90 (Etsy $8.59); 2 journals $16.99 — Payhip keeps $15.35 (Etsy $14.93); 3 journals $23.99 — Payhip keeps $21.79 (Etsy $21.26); 4 journals $29.99 — Payhip keeps $27.32 (Etsy $26.69); 5 journals $34.99 — Payhip keeps $31.93 (Etsy $31.22); 6 journals $39.99 — Payhip keeps $36.53 (Etsy $35.74). Bundles earn less per buyer than individual sales; they pay only if they lift conversion / order value.
 - Physical gift sets DEFERRED to Phase 2 (Lulu Direct, BookVault). Do NOT introduce Shopify / WooCommerce / Wix solely for physical bundles.
 
 ### KDP submission calendar — relative weeks
