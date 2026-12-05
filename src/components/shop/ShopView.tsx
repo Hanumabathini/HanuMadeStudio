@@ -10,6 +10,8 @@ import { reducedMotion } from "@/lib/stores";
 import { PageScroll } from "@/providers/PageScroll";
 import { Curtain, SiteFooter, SiteHeader, useReveal } from "@/components/site/SiteChrome";
 import { CoverImage } from "./CoverImage";
+import { FAMILY_LEGACY } from "@/lib/family-legacy";
+const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? "/HanuMadeStudio";
 
 const ShopStage = dynamic(() => import("@/components/stage/ShopStage").then((m) => m.ShopStage), { ssr: false });
 
@@ -21,7 +23,7 @@ const CATS = Object.keys(CATEGORIES) as Category[];
  * each card shows format, price and whether it can be bought today.
  */
 export function ShopView() {
-  const [filter, setFilter] = useState<Category | "all">("all");
+  const [filter, setFilter] = useState<Category | "all" | "legacy">("all");
   const root = useRef<HTMLElement>(null);
   const hero = useRef<HTMLHeadingElement>(null);
   useReveal(root, [filter]);
@@ -34,7 +36,7 @@ export function ShopView() {
     return () => ctx.revert();
   }, []);
 
-  const shown = filter === "all" ? CATS : [filter];
+  const shown = filter === "all" ? CATS : filter === "legacy" ? [] : [filter];
   const onSale = EDITIONS.filter((e) => purchaseFor(e).onSale).length;
 
   return (
@@ -52,8 +54,8 @@ export function ShopView() {
                 <span className="h-px w-12 bg-bone/50" />
               </div>
               <h1 id="shop-title" ref={hero} className="font-serif text-[clamp(48px,7.2vw,128px)] font-normal leading-[0.9] tracking-[-0.02em]">
-                <span className="block overflow-hidden pb-[0.08em]"><span data-line className="block">Thirty editions,</span></span>
-                <span className="block overflow-hidden pb-[0.08em]"><span data-line className="block italic text-tungsten">six shelves.</span></span>
+                <span className="block overflow-hidden pb-[0.08em]"><span data-line className="block">Thirty-six editions,</span></span>
+                <span className="block overflow-hidden pb-[0.08em]"><span data-line className="block italic text-tungsten">seven shelves.</span></span>
               </h1>
             </div>
             <div className="max-w-[34ch] font-mono text-[11px] uppercase leading-[1.9] tracking-[0.16em] text-bone/60">
@@ -67,7 +69,7 @@ export function ShopView() {
         {/* Filter */}
         <div className="sticky top-[calc(3.5vh+48px)] z-30 border-y border-bone/15 bg-obsidian/85 backdrop-blur">
           <div role="tablist" aria-label="Filter by shelf" className="flex gap-2 overflow-x-auto px-[6vw] py-4 [scrollbar-width:none] max-md:px-5" data-lenis-prevent-wheel>
-            {(["all", ...CATS] as const).map((c) => (
+            {(["all", "legacy", ...CATS] as const).map((c) => (
               <button
                 key={c}
                 role="tab"
@@ -77,7 +79,7 @@ export function ShopView() {
                   filter === c ? "border-bone bg-bone text-ink" : "border-bone/25 text-bone/70 hover:border-bone/60 hover:text-bone"
                 }`}
               >
-                {c === "all" ? "All 30" : CATEGORIES[c]}
+                {c === "all" ? "All 36" : c === "legacy" ? "Family Legacy" : CATEGORIES[c]}
               </button>
             ))}
           </div>
@@ -85,6 +87,7 @@ export function ShopView() {
 
         {/* Shelves */}
         <div key={filter}>
+          {(filter === "all" || filter === "legacy") && <LegacyShelf /> }
           {shown.map((c) => (
             <Shelf key={c} category={c} number={CATS.indexOf(c) + 1} />
           ))}
@@ -155,4 +158,11 @@ function Card({ edition }: { edition: Edition }) {
       </Link>
     </li>
   );
+}
+
+function LegacyShelf() {
+  return <section id="family-legacy" aria-labelledby="legacy-shelf" className="scroll-mt-40 border-b border-bone/15 px-[6vw] py-24 max-md:px-5 max-md:py-16">
+    <div className="mb-10"><p className="font-mono text-[11px] uppercase tracking-widest text-tungsten">New collection · Six upcoming editions</p><h2 id="legacy-shelf" className="mt-4 font-serif text-[clamp(38px,4.6vw,76px)] leading-none">Family Legacy</h2><p className="mt-4 text-bone/70">Guided keepsake journals for the stories only your family can tell.</p><Link href="/family-legacy" className="inline-block mt-5 border-b border-bone/40">Explore the collection and free samples</Link></div>
+    <ul className="grid grid-cols-2 gap-x-6 gap-y-12 md:grid-cols-3 lg:grid-cols-6">{FAMILY_LEGACY.map(ed => <li key={ed.id} data-reveal><Link href={`/family-legacy#${ed.id}`} className="group block"><img src={`${BASE}/family-legacy/${ed.id}/cover.webp`} alt={ed.title + " cover"} width={700} height={1000} loading="lazy" className="w-full shadow-xl transition-transform duration-500 motion-safe:group-hover:-translate-y-1"/><p className="mt-4 font-mono text-[10px] uppercase tracking-widest text-bone/50">Coming soon</p><h3 className="mt-2 font-serif text-xl leading-tight">{ed.title}</h3><p className="mt-2 text-sm text-bone/60">{ed.audience} · 152 pages</p></Link></li>)}</ul>
+  </section>;
 }
