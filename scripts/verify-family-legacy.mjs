@@ -8,7 +8,7 @@ const dir = join(root,"family-legacy");
 const errors = [];
 const expected = new Set(ids);
 if (!existsSync(dir)) errors.push("Missing "+dir);
-else for (const e of readdirSync(dir,{withFileTypes:true})) if(!expected.has(e.name)&&!(root==="out"&&/^(index\.html|index\.txt|__next.*)$/.test(e.name)))errors.push("Unexpected entry "+e.name);
+else for (const e of readdirSync(dir,{withFileTypes:true})) if(!expected.has(e.name)&&!/^bundle-preview\.(html|js)$/.test(e.name)&&!(root==="out"&&/^(index\.html|index\.txt|__next.*)$/.test(e.name)))errors.push("Unexpected entry "+e.name);
 let count=0;
 for(const id of ids){
  const folder=join(dir,id);

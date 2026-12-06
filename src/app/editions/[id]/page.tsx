@@ -14,8 +14,10 @@ export async function generateMetadata(props: { params: Promise<{ id: string }> 
   const ed = EDITIONS.find((e) => e.id === id);
   if (!ed) return {};
   return {
-    title: `${ed.title} — Hanumade Studio`,
+    title: `${ed.title} — HanuMade Studio`,
     description: `${ed.subtitle}. From the ${CATEGORIES[ed.category]} shelf.`,
+    alternates: { canonical: `/editions/${ed.id}/` },
+    openGraph: { title: `${ed.title} — HanuMade Studio`, url: `/editions/${ed.id}/` },
   };
 }
 

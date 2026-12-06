@@ -6,8 +6,18 @@ const serif = Instrument_Serif({ subsets: ["latin"], weight: "400", style: ["nor
 const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-jetbrains-mono" });
 
 export const metadata: Metadata = {
-  title: "Hanumade Studio — Reading Room",
+  metadataBase: new URL("https://hanumadestudio.com/"),
+  title: "HanuMade Studio — Reading Room",
   description: "Thoughtful paper goods and digital tools: coloring books, planners, journals, workbooks and templates.",
+  applicationName: "HanuMade Studio",
+  openGraph: {
+    type: "website",
+    siteName: "HanuMade Studio",
+    title: "HanuMade Studio — Reading Room",
+    description: "Thoughtful paper goods and digital tools: coloring books, planners, journals, workbooks and templates.",
+    images: [{ url: "/family-legacy/the-woman-before-mom/cover.webp", width: 700, height: 1000, alt: "The Woman Before Mom cover" }],
+  },
+  twitter: { card: "summary_large_image" },
 };
 
 export const viewport: Viewport = { themeColor: "#0c1517" };
