@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { SmoothScroll } from "@/providers/SmoothScroll";
 import { ExperienceLoader } from "@/components/canvas/ExperienceLoader";
 import { Preloader } from "@/components/dom/Preloader";
@@ -7,6 +8,8 @@ import { Callouts } from "@/components/dom/Callouts";
 import { ScrollTrack } from "@/components/dom/ScrollTrack";
 import { DebugOverlay } from "@/components/dom/DebugOverlay";
 import { CutToInk } from "@/components/dom/CutToInk";
+
+export const metadata: Metadata = { alternates: { canonical: "/" }, openGraph: { url: "/" } };
 
 /**
  * Layer stack, back to front:
